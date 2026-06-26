@@ -1,0 +1,17 @@
+name: knowledge-bank-ci
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - flake8
+  - pytest
+  - numpy<2
+  - pip:
+      - pdfplumber==0.11.0
+      - faiss-cpu
+      - sentence-transformers==2.7.0
+      - tqdm==4.66.2
+      - colorama==0.4.6
+      - pandas==2.2.1
+      - scikit-learn==1.4.2

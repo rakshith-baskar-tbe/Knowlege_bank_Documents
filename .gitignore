@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Build outputs
+build/
+dist/
+*.spec.bak
+
+# Runtime data — never commit models, indexes, or personal PDFs
+index_store/
+models/
+pdf_folder/
+*.gguf
+*.part
+
+# EasyOCR downloaded models cache
+.EasyOCR/
+
+# OS noise
+.DS_Store
+Thumbs.db
+
+# Graphify analysis output
+graphify-out/

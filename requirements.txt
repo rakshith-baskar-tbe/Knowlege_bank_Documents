@@ -1,0 +1,26 @@
+--index-url https://download.pytorch.org/whl/cu128
+--extra-index-url https://pypi.org/simple
+
+torch
+torchvision
+
+# LLM inference (CUDA 12.8 build installed separately in setup.bat)
+# llama-cpp-python installed via setup.bat with Blackwell-compatible wheel
+
+# PDF processing (pymupdf4llm ~40x faster than pdfplumber)
+pymupdf4llm
+
+# Embeddings + vector search
+numpy<2
+sentence-transformers
+faiss-cpu
+
+# Hybrid BM25 + FAISS retrieval
+rank_bm25
+
+# OCR for scanned/image-based PDFs (GPU-accelerated, no system Tesseract needed)
+easyocr
+
+# Utilities
+tqdm==4.66.2
+colorama==0.4.6
